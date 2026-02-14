@@ -1,0 +1,5 @@
+{
+  "name": "OpenClaw Skill Marketplace",
+  "description": "A futuristic dashboard and marketplace for managing AI agent skills, featuring a live persona simulator powered by Gemini, real-time analytics, and a remote kill-switch for agent control.",
+  "requestFramePermissions": []
+}
